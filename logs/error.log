@@ -1,0 +1,91 @@
+
+2026-02-26 18:23:16 [main] ERROR ActionDriver - Text not Matching: Invalid credentials not equal Invalid credentialsg
+2026-02-26 18:27:23 [main] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-02-26 18:45:13 [TestNG-test-OrangeHRMTest1-1] ERROR ActionDriver - Element is not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //input[@name='username'] (tried for 20 second(s) with 500 milliseconds interval)
+2026-02-26 18:45:13 [TestNG-test-OrangeHRMTest1-1] ERROR ActionDriver - Unable to enter the text: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=145.0.7632.110)
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [30f992b29ce8d1b1dcc46f9276dccd7a, findElement {using=xpath, value=//input[@name='username']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50784}, goog:processID: 83908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50784/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 30f992b29ce8d1b1dcc46f9276dccd7a
+2026-02-26 18:45:39 [TestNG-test-OrangeHRMTest1-1] ERROR ActionDriver - Unable to click the element: stale element reference: stale element not found
+  (Session info: chrome=145.0.7632.110)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [55bce6841086072abe9cb95c9dda227d, clickElement {id=f.C98783D7CC0ADC01F947817D627E9CF4.d.81FECD68A2E426B8E55BE7B3DDF6F242.e.8}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63932}, goog:processID: 90736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63932/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (55bce6841086072abe9cb95c9dda227d)] -> xpath: //button[@type='submit']]
+Session ID: 55bce6841086072abe9cb95c9dda227d
+2026-02-26 18:45:49 [TestNG-test-OrangeHRMTest1-1] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-02-26 18:45:49 [TestNG-test-OrangeHRMTest1-2] ERROR ActionDriver - Element is not visible: Session ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {value=//div[@class='oxd-brand-banner']//img, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63932}, goog:processID: 90736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63932/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-02-26 18:45:49 [TestNG-test-OrangeHRMTest1-2] ERROR ActionDriver - Unable to descripbe the elementSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {value=//div[@class='oxd-brand-banner']//img, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63932}, goog:processID: 90736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63932/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-02-26 18:45:49 [TestNG-test-OrangeHRMTest1-2] ERROR ActionDriver - Element not dispalyed: Session ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {value=//div[@class='oxd-brand-banner']//img, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63932}, goog:processID: 90736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63932/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-02-26 19:27:37 [TestNG-test-OrangeHRMTest1-1] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-02-26 19:32:23 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-02-26 19:38:23 [TestNG-tests-1] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-02-26 19:41:21 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-02-26 19:41:22 [TestNG-test-OrangeHRMTest1-4] ERROR ActionDriver - Element is not visible: Session ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {value=//span[text()='Admin'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63019}, goog:processID: 80388, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63019/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-02-26 19:41:22 [TestNG-test-OrangeHRMTest1-4] ERROR ActionDriver - Unable to descripbe the elementSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {value=//span[text()='Admin'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63019}, goog:processID: 80388, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63019/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-02-26 19:41:22 [TestNG-test-OrangeHRMTest1-4] ERROR ActionDriver - Element not dispalyed: Session ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {value=//span[text()='Admin'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63019}, goog:processID: 80388, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63019/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-03-07 12:44:28 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-03-10 12:37:03 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Element is not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //p[contains(@class,'oxd-text oxd-text--p oxd')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61380}, goog:processID: 22556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61380/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a46388375f6dec759c4ffb43aaf22f64
+2026-03-10 12:37:13 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Unable to compare texts: no such element: Unable to locate element: {"method":"xpath","selector":"//p[contains(@class,'oxd-text oxd-text--p oxd')]"}
+  (Session info: chrome=145.0.7632.160)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a46388375f6dec759c4ffb43aaf22f64, findElement {value=//p[contains(@class,'oxd-text oxd-text--p oxd')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\nithi\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61380}, goog:processID: 22556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61380/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a46388375f6dec759c4ffb43aaf22f64
+2026-03-10 12:41:05 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-03-10 13:15:27 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-04 23:01:46 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-04 23:06:54 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-04 23:08:35 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-04 23:10:41 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-08 01:01:29 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-08 16:32:42 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-08 16:52:13 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-08 16:54:09 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
+2026-04-08 16:56:38 [TestNG-test-OrangeHRMTest1-3] ERROR ActionDriver - Text not Matching: {Invalid credentials} not equal {Invalid credentialsg}
